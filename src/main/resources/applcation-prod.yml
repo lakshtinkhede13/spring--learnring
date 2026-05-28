@@ -1,0 +1,11 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://laksh9575869009_db_user:Laksh1234@ac-x3jyvbi-shard-00-00.pou7bos.mongodb.net:27017,ac-x3jyvbi-shard-00-01.pou7bos.mongodb.net:27017,ac-x3jyvbi-shard-00-02.pou7bos.mongodb.net:27017/studyapi?tls=true&replicaSet=atlas-wh474t-shard-0&authSource=admin&appName=Cluster0
+      database: studyapi
+
+
+server:
+  port: 8080
+  servlet:
+    context-path: /usermodule
